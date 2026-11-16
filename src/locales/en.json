@@ -1,0 +1,255 @@
+{
+  "ui": {
+    "langAria": "Language",
+    "desktopAria": "Desktop icons",
+    "close": "Close",
+    "open": "Open: ",
+    "now": "Now",
+    "projTitle": "Projects",
+    "aboutTitle": "About Lucy Park",
+    "expTitle": "Experience",
+    "stackTitle": "Tech Stack",
+    "infoSuffix": " Info",
+    "mail": "Send email",
+    "mailLabel": "Say Hello",
+    "viewAria": "View as",
+    "iconView": "View as icons",
+    "listView": "View as list",
+    "searchPh": "Search projects",
+    "sideHead1": "PLACES",
+    "sideHead2": "COMPANIES",
+    "all": "All",
+    "kind": {
+      "team": "Team project",
+      "personal": "Solo project",
+      "shopify": "Shopify work"
+    },
+    "colName": "Name",
+    "colKind": "Kind",
+    "colWhen": "Period",
+    "colCompany": "Company",
+    "colRole": "Role",
+    "colDur": "Duration",
+    "empty": "No projects match",
+    "itemCount_one": "{{count}} item",
+    "itemCount_other": "{{count}} items",
+    "lbDesc": "About",
+    "lbCompany": "Company",
+    "lbWhen": "Period",
+    "lbWork": "What I built",
+    "lbTech": "Tech",
+    "lbParticipants": "Projects",
+    "inProgress": " / in progress",
+    "expTotal": "Total experience: {{dur}}",
+    "stackCount": "{{areas}} areas, {{count}} technologies",
+    "weeks": "{{count}} wks",
+    "years_one": "{{count}} yr",
+    "years_other": "{{count}} yrs",
+    "months_one": "{{count}} mo",
+    "months_other": "{{count}} mos",
+    "icon": {
+      "projects": "Projects",
+      "about": "About",
+      "exp": "Experience",
+      "stack": "Stack"
+    }
+  },
+  "about": {
+    "name": "Lucy Park",
+    "photoAlt": "Illustrated character of Lucy Park",
+    "title": "Full Stack & Shopify Developer",
+    "cv": "Download CV",
+    "i1": "I'm Lucy Park, a full-stack developer who takes a service from start to finish.",
+    "i2": "Through global e-commerce work on Shopify, I've helped build and customize online stores for 40+ brands in Korea and abroad.",
+    "i3": "Now working as a freelance Shopify developer, I'm expanding my skills in React, Next.js, TypeScript, Node.js, Express, and PostgreSQL so I can design and build whole services from front end to back end.",
+    "i4": "Next, I want to grow into a full-stack developer who brings LLMs into web services to solve real problems."
+  },
+  "exp": {
+    "herma": {
+      "role": "Freelance Shopify Developer"
+    },
+    "concentrix": {
+      "role": "Frontend Developer"
+    },
+    "cbt300": {
+      "role": "Frontend Developer"
+    }
+  },
+  "link": {
+    "githubFe": "GitHub FE",
+    "githubBe": "GitHub BE",
+    "play": "Play the game",
+    "site": "Visit site"
+  },
+  "badge": {
+    "fullstack": "Full-stack",
+    "backend": "Backend",
+    "wip": "WIP",
+    "shopify": "Shopify"
+  },
+  "projects": {
+    "snack": {
+      "name": "SNACK",
+      "summary": "Office snack purchase requests and budget management",
+      "work": [
+        "Auth, User, Invitations APIs",
+        "RAG-based AI assistant Snacky",
+        "Deploy on AWS EC2 with Nginx and PM2",
+        "RDS and S3 integration, HTTPS",
+        "GitHub Actions CI/CD",
+        "Cloudflare Turnstile bot blocking, proxy setup"
+      ]
+    },
+    "favoritePhoto": {
+      "name": "Favorite Photo",
+      "summary": "Photo-card trading service",
+      "work": [
+        "Backend setup; User, Point, Notification APIs",
+        "SSE real-time notifications (BE and FE)",
+        "Google OAuth login (BE and FE)",
+        "Image upload API with multer",
+        "Loading and global error handling (FE)"
+      ]
+    },
+    "studyForest": {
+      "name": "Study Forest",
+      "summary": "Study record service",
+      "work": [
+        "Today's Focus page and timer",
+        "APIs to save and read focus records",
+        "Schema and API route design",
+        "Shared backend error handling",
+        "Shared FE Tag component"
+      ]
+    },
+    "sharks": {
+      "name": "WATCH OUT, SHARKS!",
+      "summary": "Korean typing game for kids",
+      "work": [
+        "500 words across 5 topics",
+        "Offline play, home-screen install (PWA)",
+        "Sound effects with Web Audio API"
+      ]
+    },
+    "manseryeok": {
+      "name": "Cheonmunseong Manseryeok",
+      "summary": "Manseryeok (Four Pillars calendar) engine",
+      "work": ["Solo development, in progress"]
+    },
+    "saju": {
+      "name": "Saju site",
+      "summary": "Web service that reads saju",
+      "work": ["Solo development, in progress"]
+    },
+    "hermaSite": {
+      "name": "Herma Studio site",
+      "summary": "Shopify agency website",
+      "work": ["Lead developer, in progress"]
+    },
+    "abib": {
+      "name": "Abib",
+      "summary": "Migration project"
+    },
+    "podl": {
+      "name": "PO:DL",
+      "summary": "Theme store build"
+    },
+    "mimicri": {
+      "name": "MIMICRI",
+      "summary": "Theme store build"
+    },
+    "serumkind": {
+      "name": "SERUMKIND",
+      "summary": "Theme store build"
+    },
+    "frazile": {
+      "name": "FRAZILE",
+      "summary": "Theme store build"
+    },
+    "hermaShopify": {
+      "name": "Herma Studio Shopify builds",
+      "summary": "Brands whose theme stores I built",
+      "work": ["Theme store builds", "Currently collaborating as a freelance Shopify developer"],
+      "participants": ["KWANGJUYO", "Jaminkyung", "entre rêves", "neafneaf", "LASH"]
+    },
+    "hanyul": {
+      "name": "Hanyul Global",
+      "summary": "Theme store build"
+    },
+    "innisfreeJp": {
+      "name": "innisfree JP",
+      "summary": "Theme store build"
+    },
+    "concentrixShopify": {
+      "name": "Concentrix Shopify projects",
+      "summary": "Brand theme customization, screen fixes and a Shopify app",
+      "work": [
+        "CNXK SSO Shopify app: partly contributed to social login",
+        "Theme customization for 7 brand sites",
+        "Partial screen fixes for NCAT USA Shopify Hybrid Commerce"
+      ],
+      "participants": [
+        "Sulwhasoo",
+        "LANEIGE",
+        "HERA",
+        "AESTURA",
+        "Mamonde",
+        "mise en scène",
+        "Ryo",
+        "NCAT USA",
+        "CNXK SSO (Shopify app)"
+      ]
+    },
+    "cbt300Site": {
+      "name": "300cbt company site",
+      "summary": "Company site build"
+    },
+    "linefriends": {
+      "name": "LINE FRIENDS SQUARE",
+      "summary": "Theme build and customization",
+      "work": ["Theme build", "Customization"]
+    },
+    "diorBeauty": {
+      "name": "Dior Beauty",
+      "summary": "New store build and maintenance",
+      "work": ["New store build", "Maintenance"]
+    },
+    "axisY": {
+      "name": "AXIS-Y",
+      "summary": "Store build and main, PLP and PDP development",
+      "work": ["Store build", "Main, PLP and PDP development"]
+    },
+    "wiggleJp": {
+      "name": "Wiggle Wiggle Japan",
+      "summary": "Store build and main page development",
+      "work": ["Store build", "Main page development"]
+    },
+    "hjc": {
+      "name": "HJC Helmets Global Stores",
+      "summary": "Store build and theme customization",
+      "work": ["Store build", "Theme customization"]
+    },
+    "cbt300Shopify": {
+      "name": "300cbt Shopify projects",
+      "summary": "Stores where I contributed theme customization",
+      "work": ["Joined many overseas store builds while maintaining Dior Korea"],
+      "participants": [
+        "Seymourondo",
+        "Black Briar",
+        "Blue Bottle",
+        "Dear Dahlia",
+        "HERA",
+        "Dimito",
+        "HJC Sports",
+        "ohora",
+        "Dr.G",
+        "Anua",
+        "AMORE MALL",
+        "Kkotdam",
+        "Esther Formula",
+        "Pesroom",
+        "Coldframe"
+      ]
+    }
+  }
+}

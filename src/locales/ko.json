@@ -1,0 +1,248 @@
+{
+  "ui": {
+    "langAria": "언어",
+    "desktopAria": "데스크탑 아이콘",
+    "close": "닫기",
+    "open": "열기: ",
+    "now": "현재",
+    "projTitle": "프로젝트",
+    "aboutTitle": "박지선 소개",
+    "expTitle": "경력",
+    "stackTitle": "기술 스택",
+    "infoSuffix": " 정보",
+    "mail": "이메일 보내기",
+    "mailLabel": "메일 보내기",
+    "viewAria": "보기 방식",
+    "iconView": "아이콘으로 보기",
+    "listView": "목록으로 보기",
+    "searchPh": "프로젝트 검색",
+    "sideHead1": "장소",
+    "sideHead2": "회사",
+    "all": "전체",
+    "kind": {
+      "team": "팀 프로젝트",
+      "personal": "개인 프로젝트",
+      "shopify": "Shopify 작업"
+    },
+    "colName": "이름",
+    "colKind": "종류",
+    "colWhen": "기간",
+    "colCompany": "회사",
+    "colRole": "역할",
+    "colDur": "근무 기간",
+    "empty": "조건에 맞는 프로젝트가 없어요",
+    "itemCount": "{{count}}개 항목",
+    "lbDesc": "설명",
+    "lbCompany": "회사",
+    "lbWhen": "기간",
+    "lbWork": "작업한 부분",
+    "lbTech": "사용 기술",
+    "lbParticipants": "참여 프로젝트",
+    "inProgress": " / 개발 진행 중",
+    "expTotal": "총 경력 {{dur}}",
+    "stackCount": "{{areas}}개 분야, {{count}}개 기술",
+    "weeks": "{{count}}주",
+    "years": "{{count}}년",
+    "months": "{{count}}개월",
+    "icon": {
+      "projects": "프로젝트",
+      "about": "소개",
+      "exp": "경력",
+      "stack": "기술 스택"
+    }
+  },
+  "about": {
+    "name": "박지선",
+    "photoAlt": "박지선 캐릭터 일러스트",
+    "title": "Full Stack & Shopify Developer",
+    "cv": "CV 다운로드",
+    "i1": "서비스의 시작부터 완성까지 책임지는 풀스택 개발자 박지선입니다.",
+    "i2": "Shopify 기반 글로벌 이커머스 개발을 통해 국내외 40여 개 브랜드의 온라인 스토어 구축 및 커스터마이징에 참여했습니다.",
+    "i3": "현재 Shopify 프리랜서 개발자로 활동하며, 프론트엔드부터 백엔드까지 서비스 전반을 직접 설계하고 구현할 수 있도록 React, Next.js, TypeScript와 Node.js, Express, PostgreSQL 기반의 개발 역량을 확장하고 있습니다.",
+    "i4": "앞으로는 AI LLM 기술을 웹서비스에 접목하여 실질적인 문제를 해결하는 풀스택 개발자로 성장하고자 합니다."
+  },
+  "exp": {
+    "herma": {
+      "role": "프리랜서 Shopify 개발자"
+    },
+    "concentrix": {
+      "role": "프론트엔드 개발자"
+    },
+    "cbt300": {
+      "role": "프론트엔드 개발자"
+    }
+  },
+  "link": {
+    "githubFe": "GitHub FE",
+    "githubBe": "GitHub BE",
+    "play": "게임하러 가기",
+    "site": "사이트 방문"
+  },
+  "badge": {
+    "fullstack": "풀스택",
+    "backend": "백엔드",
+    "wip": "WIP",
+    "shopify": "Shopify"
+  },
+  "projects": {
+    "snack": {
+      "name": "SNACK (간식대장)",
+      "summary": "사내 간식 구매 요청과 예산 관리 서비스",
+      "work": [
+        "Auth, User, Invitations API",
+        "RAG 기반 AI 어시스턴트 Snacky",
+        "AWS EC2에 Nginx, PM2로 배포",
+        "RDS, S3 연동과 HTTPS 적용",
+        "GitHub Actions CI/CD",
+        "Cloudflare Turnstile 봇 차단, 프록시 설정"
+      ]
+    },
+    "favoritePhoto": {
+      "name": "최애의 포토",
+      "summary": "포토카드 기반 거래 서비스",
+      "work": [
+        "백엔드 초기 셋업, 유저, 포인트, 알림 API",
+        "SSE 실시간 알림 (BE, FE)",
+        "Google OAuth 로그인 (BE, FE)",
+        "multer 이미지 업로드 API",
+        "로딩, 전역 에러 처리 (FE)"
+      ]
+    },
+    "studyForest": {
+      "name": "공부의 숲",
+      "summary": "공부 기록 서비스",
+      "work": [
+        "오늘의 집중 페이지와 타이머",
+        "집중 기록 저장, 조회 API",
+        "스키마와 API 경로 설계",
+        "백엔드 공통 에러 처리",
+        "FE 공통 Tag 컴포넌트"
+      ]
+    },
+    "sharks": {
+      "name": "WATCH OUT, SHARKS!",
+      "summary": "초등학생용 한글 타자 게임",
+      "work": ["단어 500개, 5개 주제", "오프라인 실행, 홈 화면 설치 (PWA)", "Web Audio API 효과음"]
+    },
+    "manseryeok": {
+      "name": "천문성 만세력",
+      "summary": "만세력 엔진",
+      "work": ["1인 개발, 개발 진행 중"]
+    },
+    "saju": {
+      "name": "사주 사이트",
+      "summary": "사주를 풀어주는 웹서비스",
+      "work": ["1인 개발, 개발 진행 중"]
+    },
+    "hermaSite": {
+      "name": "Herma Studio 사이트",
+      "summary": "Shopify 에이전시 웹사이트",
+      "work": ["개발 총괄, 개발 진행 중"]
+    },
+    "abib": {
+      "name": "아비브 (Abib)",
+      "summary": "마이그레이션 프로젝트"
+    },
+    "podl": {
+      "name": "PO:DL",
+      "summary": "테마 스토어 구축"
+    },
+    "mimicri": {
+      "name": "미미크리",
+      "summary": "테마 스토어 구축"
+    },
+    "serumkind": {
+      "name": "SERUMKIND",
+      "summary": "테마 스토어 구축"
+    },
+    "frazile": {
+      "name": "FRAZILE",
+      "summary": "테마 스토어 구축"
+    },
+    "hermaShopify": {
+      "name": "Herma Studio Shopify 구축",
+      "summary": "테마 스토어를 구축한 브랜드 모음",
+      "work": ["테마 스토어 구축", "이 외에도 현재 프리랜서 Shopify 개발자로 협업 중"],
+      "participants": ["광주요", "자민경", "앙트레브", "니프니프", "래쉬"]
+    },
+    "hanyul": {
+      "name": "한율 글로벌",
+      "summary": "테마 스토어 구축"
+    },
+    "innisfreeJp": {
+      "name": "이니스프리 JP",
+      "summary": "테마 스토어 구축"
+    },
+    "concentrixShopify": {
+      "name": "Concentrix Shopify 프로젝트 참여",
+      "summary": "브랜드 웹 테마 커스텀, 화면 수정, Shopify 앱 개발 참여",
+      "work": [
+        "CNXK SSO Shopify 앱 간편 로그인 일부 참여",
+        "7개 브랜드 웹 테마 커스텀 참여",
+        "NCAT USA Shopify Hybrid Commerce 일부 화면 수정 참여"
+      ],
+      "participants": [
+        "설화수",
+        "라네즈",
+        "헤라",
+        "에스트라",
+        "마몽드",
+        "미장센",
+        "려",
+        "NCAT USA",
+        "CNXK SSO (Shopify 앱)"
+      ]
+    },
+    "cbt300Site": {
+      "name": "300cbt 사이트",
+      "summary": "회사 사이트 구축"
+    },
+    "linefriends": {
+      "name": "라인프렌즈 스퀘어",
+      "summary": "테마 구축 및 커스터마이징",
+      "work": ["테마 구축", "커스터마이징"]
+    },
+    "diorBeauty": {
+      "name": "디올 뷰티",
+      "summary": "스토어 신규 구축 및 유지보수",
+      "work": ["스토어 신규 구축", "유지보수"]
+    },
+    "axisY": {
+      "name": "엑시스와이 (AXIS-Y)",
+      "summary": "스토어 구축 및 메인, PLP, PDP 개발",
+      "work": ["스토어 구축", "메인, PLP, PDP 개발"]
+    },
+    "wiggleJp": {
+      "name": "위글위글 일본몰",
+      "summary": "스토어 구축 및 메인 페이지 개발",
+      "work": ["스토어 구축", "메인 페이지 개발"]
+    },
+    "hjc": {
+      "name": "HJC Helmets 글로벌 스토어",
+      "summary": "스토어 구축 및 테마 커스터마이징",
+      "work": ["스토어 구축", "테마 커스터마이징"]
+    },
+    "cbt300Shopify": {
+      "name": "300cbt Shopify 프로젝트 참여",
+      "summary": "테마 커스텀 개발에 참여한 스토어 모음",
+      "work": ["디올 한국몰 유지보수를 진행하며 해외 제작 다수 참여"],
+      "participants": [
+        "세이모온도",
+        "블랙브라이어",
+        "블루보틀",
+        "디어달리아",
+        "헤라",
+        "디미토",
+        "HJC 스포츠",
+        "오호라",
+        "닥터지",
+        "아누아",
+        "아모레몰",
+        "꽃담",
+        "에스더 포뮬러",
+        "페스룸",
+        "콜드프레임"
+      ]
+    }
+  }
+}

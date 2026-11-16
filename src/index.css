@@ -1,0 +1,150 @@
+@import url("./styles/reset.css");
+@import url("./styles/desktop.css");
+
+@font-face {
+  font-family: "Pretendard";
+  src: url("./assets/fonts/PretendardVariable.woff2") format("woff2");
+  font-weight: 45 920;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Primitive colors */
+  --p-white: #fff;
+  --p-black: #000;
+  --p-gray-50: #f4f4f4;
+  --p-gray-100: #ececec;
+  --p-gray-200: #d4d4d4;
+  --p-gray-300: #b3b3b3;
+  --p-gray-400: #8a8a8a;
+  --p-gray-500: #7d7d7d;
+  --p-gray-700: #333;
+  --p-gray-900: #1a1a1a;
+  --p-ink-500: #566072;
+  --p-ink-600: #4d5870;
+  --p-ink-900: #1f2d46;
+  --p-ink-950: #1c2434;
+  --p-steel-50: #edf3fe;
+  --p-steel-100: #dfe5ee;
+  --p-steel-150: #d4d9e2;
+  --p-steel-200: #b4c0d4;
+  --p-steel-300: #a3acb9;
+  --p-blue-300: #8bbcf7;
+  --p-blue-400: #5b9bed;
+  --p-blue-500: #3f85e3;
+  --p-blue-550: #3875d7;
+  --p-blue-600: #2468cc;
+  --p-blue-700: #2257ad;
+  --p-blue-800: #1a4fcf;
+  --p-role-blue: #3d8bf2;
+  --p-role-blue-border: #1f5fc0;
+  --p-amber-400: #ffb340;
+  --p-amber-700: #b86e00;
+  --p-lime-300: #c6e04a;
+  --p-lime-700: #7d9a10;
+  --p-red-400: #ff5d4d;
+  --p-red-700: #c4190a;
+  --p-yellow-400: #ffcb31;
+  --p-green-400: #4fd34a;
+  --p-focus: #ffd54a;
+
+  /* Semantic colors */
+  --bg-window: var(--p-gray-100);
+  --bg-content: var(--p-white);
+  --bg-sidebar: var(--p-steel-100);
+  --bg-row-alt: var(--p-steel-50);
+  --bg-selection: var(--p-blue-550);
+  --bg-wallpaper: var(--p-blue-800);
+  --bg-accent: var(--p-blue-500);
+  --text-primary: var(--p-gray-900);
+  --text-strong: var(--p-ink-950);
+  --text-secondary: var(--p-ink-600);
+  --text-tertiary: var(--p-ink-500);
+  --text-on-accent: var(--p-white);
+  --text-chip: var(--p-ink-900);
+  --border-default: var(--p-gray-300);
+  --border-strong: var(--p-gray-500);
+  --border-panel: var(--p-steel-300);
+  --border-chip: var(--p-steel-200);
+  --border-divider: var(--p-steel-150);
+  --border-accent: var(--p-blue-700);
+  --badge-wip-bg: var(--p-amber-400);
+  --badge-wip-border: var(--p-amber-700);
+  --badge-shopify-bg: var(--p-lime-300);
+  --badge-shopify-border: var(--p-lime-700);
+  --badge-role-bg: var(--p-role-blue);
+  --badge-role-border: var(--p-role-blue-border);
+  --window-close: var(--p-red-400);
+  --window-minimize: var(--p-yellow-400);
+  --window-zoom: var(--p-green-400);
+  --focus-ring: var(--p-focus);
+
+  /* Spacing */
+  --space-2: 2px;
+  --space-4: 4px;
+  --space-6: 6px;
+  --space-8: 8px;
+  --space-10: 10px;
+  --space-12: 12px;
+  --space-14: 14px;
+  --space-16: 16px;
+  --space-18: 18px;
+  --space-24: 24px;
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-pill: 12px;
+  --radius-full: 999px;
+
+  /* Typography */
+  --font-family-base: "Pretendard", "Lucida Grande", "Apple SD Gothic Neo", sans-serif;
+  --font-family-mono: ui-monospace, Consolas, monospace;
+  --font-weight-regular: 400;
+  --font-weight-bold: 700;
+  --font-size-body: 13px;
+  --line-height-body: 1.5;
+  --font-size-button: 13px;
+  --line-height-button: 1.2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-body);
+  background-color: var(--bg-window);
+  color: var(--text-primary);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  font-size: var(--font-size-button);
+  line-height: var(--line-height-button);
+  color: inherit;
+}
+
+#root {
+  min-height: 100svh;
+}
