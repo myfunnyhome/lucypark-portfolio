@@ -31,9 +31,10 @@ export default function AboutWindow(frame: AboutWindowProps) {
             Email
           </AquaLink>
           <AquaLink href={CONTACT.github}>GitHub</AquaLink>
+          {/* CV 임시 숨김 — 다시 열려면 주석 해제
           <AquaLink href={CONTACT.cv} download={CONTACT.cvFileName}>
             {t("about.cv")}
-          </AquaLink>
+          </AquaLink> */}
         </div>
       </div>
     </Window>
